@@ -8,6 +8,19 @@
 2. **Веб-приложение (React + TypeScript + Vite + Express)** — локальный веб-интерфейс и серверный API для анализа, поиска на Hugging Face / CivitAI и управления файлами.
 
 ---
+<table>
+  <tr>
+    <td><img src="Pic/1.png" alt="Неиспользуемые модели" width="400"></td>
+    <td><img src="Pic/2.png" alt="Используемые модели" width="400"></td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <td><img src="Pic/3.png" alt="Подробнее о модели" width="400"></td>
+    <td><img src="Pic/4.png" alt="Настройки" width="400"></td>
+  </tr>
+</table>
 
 ## Возможности
 
@@ -49,11 +62,6 @@ cmake --build cpp/build
 
 ---
 
-## Запуск веб-версии (Node.js + React)
-
-### Требования
-- Node.js 20+
-
 ### Установка и запуск для разработки
 ```bash
 npm install
@@ -79,9 +87,6 @@ npm start
 │   └── src/
 │       ├── main.cpp            # Исходный код Win32/GDI+ приложения
 │       └── resource.rc         # Ресурсы и манифест иконки
-├── public/
-│   └── assets/aistudio/
-│       └── Frame_17_36d52dca.png # Иконка веб-приложения и вкладки браузера
 ├── src/
 │   ├── components/             # React-компоненты интерфейса
 │   ├── types/                  # TypeScript-типы моделей и результатов сканирования
@@ -89,12 +94,4 @@ npm start
 │   ├── App.tsx                 # Корневой компонент приложения
 │   ├── index.css               # Стили и переменные тем (Tailwind CSS)
 │   └── main.tsx                # Точка входа React
-├── server.ts                   # Express-сервер (сканирование, удаление, открытие папок, Win/HF API)
-├── index.html                  # HTML-шаблон веб-версии
-├── package.json                # Зависимости и npm-скрипты
-├── tsconfig.json               # Конфигурация TypeScript
-├── vite.config.ts              # Конфигурация Vite
-├── metadata.json               # Метаданные приложения
-├── .env.example                # Пример переменных окружения
-└── .gitignore                  # Исключения для Git
 ```
